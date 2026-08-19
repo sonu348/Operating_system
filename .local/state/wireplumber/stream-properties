@@ -1,0 +1,5 @@
+[stream-properties]
+Audio/Sink:node.name:auto_null={"mute":false, "volume":1.000000, "channelVolumes":[1.000000, 1.000000], "channelMap":["FL", "FR"]}
+Output/Audio:application.name:Firefox={"mute":false, "volume":1.000000, "channelMap":["FL", "FR"], "channelVolumes":[0.658423, 0.658423]}
+Output/Audio:application.name:speech-dispatcher-dummy={"mute":false, "volume":1.000000, "channelMap":["MONO"], "channelVolumes":[1.000000]}
+Output/Audio:media.role:Notification={"mute":false, "volume":1.000000, "channelVolumes":[1.000000, 1.000000], "channelMap":[]}
